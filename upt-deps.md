@@ -79,6 +79,8 @@ Asegúrate de que no haya errores y revisa si alguna dependencia requiere cambio
   npm audit fix --force
   ```
 
+  > ⚠️ **Advertencia en proyectos Astro / SSR con adaptadores (ej. `@astrojs/vercel`):** evita ejecutar `npm audit fix --force` o `npx npm-check-updates -u` a ciegas, ya que pueden provocar saltos de versión mayor (*major*) en el adaptador SSR o dependencias críticas sin resolver vulnerabilidades transitivas bloqueadas por paquetes intermedios. Prefiere actualizaciones dentro del rango semver compatible, `overrides` acotados y verificación obligatoria con `npm run build` y `npm audit`.
+
 ---
 
 ✅ Recomendación: Antes de actualizar dependencias, hacer un **commit de respaldo** en Git:

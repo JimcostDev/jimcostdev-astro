@@ -13,18 +13,18 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/vercel": "^11.0.3",
+    "@astrojs/vercel": "^12.0.0",
     "@fontsource-variable/onest": "^5.0.4",
     "@tailwindcss/vite": "^4.3.2",
-    "astro": "^7.4.12",
+    "astro": "^7.4.14",
     "tailwindcss": "^4.3.2",
     "typescript": "^7.0.2"
   },
   "overrides": {
-    "devalue": "^5.9.4",
-    "lodash": "4.17.23",
     "path-to-regexp": "^6.2.3",
-    "yaml": "^2.8.3"
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    }
   },
   "allowScripts": {
     "esbuild": true
